@@ -48,8 +48,8 @@ body * {
 }
 
 #profile img {
-  width: 112px;
-  height: 112px;
+  width: 120px;
+  height: 120px;
   object-fit: contain;
   object-position: center;
   border-radius: 50%;
