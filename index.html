@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="pt-br" class=""> 
+<html lang="pt-br" class="">
   <head>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
 
@@ -17,25 +17,39 @@
   <body>
     <div id="container">
       <div id="profile">
-        <img src="./assets/kesh2.png" alt="avatar" class="avatar"/>
-        <p>keshver</p>
+        <img
+          src="./assets/foto-perfil.jpg"
+          alt="Foto de perfil"
+          class="avatar"
+        />
+        <p>Keshiner Verônica</p>
+        <p class="bio">
+          <span id="typed"
+            >Estudante de Análise e Desenvolvimento de Sistemas</span
+          ><span class="cursor" aria-hidden="true">_</span>
+        </p>
       </div>
 
       <div id="switch" onclick="toggleMode()">
-        <button></button>
+        <button aria-label="Alternar tema claro e escuro"></button>
         <span></span>
       </div>
-      
 
       <ul>
         <li>
-          <a href="https://github.com/keshver" target="_blank">Ver meu portfólio</a>
-          <li>
-            <a href="https://www.instagram.com/keshver_" target="_blank">Instagram</a>
-            <li>
-              <a href="https://www.linkedin.com/in/keshinerveronica/" target="_blank">linkedin</a>
-            </li>
-          </li>
+          <a href="https://github.com/keshver" target="_blank">Portfólio</a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/keshver_" target="_blank"
+            >Instagram</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/keshinerveronica/"
+            target="_blank"
+            >Linkedin</a
+          >
         </li>
       </ul>
       <div id="social-links">
@@ -46,17 +60,12 @@
         <a href="https://www.instagram.com/keshver_" target="_blank">
           <ion-icon name="logo-instagram"></ion-icon>
         </a>
-        <a
-          href="https://www.linkedin.com/in/keshinerveronica/"
-          target="_blank"
-        >
+        <a href="https://www.linkedin.com/in/keshinerveronica/" target="_blank">
           <ion-icon name="logo-linkedin"></ion-icon>
         </a>
       </div>
 
-      <footer>
-        Feito com ♥ pela <a href="https://rocketseat.com.br/">Rocketseat</a>
-      </footer>
+      <footer>Feito por Keshiner Verônica</footer>
     </div>
 
     <script

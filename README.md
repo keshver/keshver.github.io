@@ -1,52 +1,72 @@
-<h1 align="center"> DevLinks </h1>
+DevLinks
 
-<p align="center">
-Programa exclusivo e gratuito, promovido pela Rocketseat para ensino de tecnologias WEB. <br/>
-<a href="https://lp.rocketseat.com.br/devlinks/inscricao?utm_source=github&utm_medium=descricao&utm_campaign=capture-devlinks&utm_term=organic&utm_content=descricao-github-mayk-brito">Estude esse projeto em formato de vídeo clicando aqui.</a>
-</p>
+Página de links em estilo neon e terminal, feita para ser meu cartão de visitas online.
+Ver o projeto no ar
 
-<p align="center">
-  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-projeto">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-layout">Layout</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#memo-licença">Licença</a>
-</p>
+Sobre | Funcionalidades | Tecnologias | Como rodar | Créditos | Licença
 
-<p align="center">
-  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=MIT&color=49AA26&labelColor=000000">
-</p>
+Mostrar imagem
 
-<br>
+DevLinks no tema escuro DevLinks no tema claro
 
-<p align="center">
-  <img alt="projeto DevLinks" src="assets/preview.jpg" width="100%">
-</p>
+<p align="center"> <sub>Tema escuro (esquerda) e tema claro (direita)</sub> </p>
+💻 Sobre
 
-## 🚀 Tecnologias
+O DevLinks reúne em uma única página os links que mais importam para a minha vida profissional: portfólio, Instagram e LinkedIn.
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
+O projeto começou a partir do DevLinks da Rocketseat, e eu refiz o visual e parte do comportamento para treinar HTML, CSS e JavaScript na prática.
 
-- HTML e CSS
-- JavaScript
-- Git e Github
-- Figma
+Acesse o projeto online
+✨ Funcionalidades
+Tema escuro e tema claro, com botão para alternar
+Visual neon com brilho na foto, nos botões e nos ícones
+Botões em fonte monoespaçada, com cursor piscando ao passar o mouse
+Frase de apresentação que digita e apaga sozinha
+Entrada animada dos botões
+Respeita quem prefere menos animação (prefers-reduced-motion)
+Foco visível para navegação pelo teclado
+Layout responsivo para celular e computador
+🚀 Tecnologias
+HTML
+CSS (variáveis, gradientes, box-shadow, animações)
+JavaScript (alternância de tema e efeito de digitação)
+Git e GitHub Pages
+Google Fonts (Inter e JetBrains Mono)
+Ionicons (ícones das redes sociais)
+🛠️ Como rodar localmente
+bash
 
-## 💻 Projeto
+# clonar o repositório
 
-O DevLinks é um agregador de links para usar como cartão de visitas online.
+git clone https://github.com/keshver/projetosite.git
 
-- [Acesse o projeto finalizado, online](https://keshver.github.io/projetosite/)
+# entrar na pasta
 
-- [Assistir aulas](https://lp.rocketseat.com.br/devlinks/inscricao?utm_source=github&utm_medium=descricao&utm_campaign=capture-devlinks&utm_term=organic&utm_content=descricao-github-mayk-brito)
+cd projetosite
 
-## 🔖 Layout
+Depois é só abrir o index.html no navegador. Se preferir, use a extensão Live Server do VS Code, que atualiza a página sozinha a cada alteração.
 
-Você pode visualizar o layout do projeto através [DESSE LINK](https://www.figma.com/community/file/1187422022288947321). É necessário ter conta no [Figma](https://figma.com) para acessá-lo.
+Estrutura
+projetosite/
+├── assets/ # imagens e ícones
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+🎨 Personalização
 
-## :memo: Licença
+As cores do brilho ficam em duas variáveis no começo do style.css:
 
-Esse projeto está sob a licença MIT.
+css
+--neon: #00f0ff;
+--neon-2: #ff2bd6;
 
----
+Trocar esses dois valores muda o brilho da página inteira. As frases do efeito de digitação ficam na lista phrases do script.js.
 
-Feito com ♥ by Rocketseat :wave: [Participe da nossa comunidade!](https://discord.gg/rocketseat)
+🙏 Créditos
+
+Projeto baseado no DevLinks, programa gratuito da Rocketseat para ensino de tecnologias web. O redesign (tema neon, botões em estilo comando, efeito de digitação e foto) é de Keshiner Verônica.
+
+📝 Licença
+
+Este projeto está sob a licença MIT. Consulte o arquivo LICENSE para mais detalhes.

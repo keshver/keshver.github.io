@@ -5,12 +5,21 @@
 }
 
 :root {
-  --text-color: white;
-  --bg-url: url(./assets/bg-mobile.jpg);
-  --stroke-color: rgba(255, 255, 255, 0.5);
-  --surface-color: rgba(255, 255, 255, 0.05);
-  --surface-color-hover: rgba(0, 0, 0, 0.02);
-  --highlight-color: rgba(255, 255, 255, 0.2);
+  --text-color: #e8f7ff;
+  --bg-url:
+    radial-gradient(circle at 20% 0%, rgba(0, 240, 255, 0.18), transparent 45%),
+    radial-gradient(
+      circle at 80% 100%,
+      rgba(255, 43, 214, 0.18),
+      transparent 45%
+    ),
+    linear-gradient(#05060f, #05060f);
+  --neon: #00f0ff; /* cor principal do brilho */
+  --neon-2: #ff2bd6; /* cor secundária do brilho */
+  --stroke-color: rgba(0, 240, 255, 0.45);
+  --surface-color: rgba(0, 240, 255, 0.05);
+  --surface-color-hover: rgba(0, 240, 255, 0.12);
+  --highlight-color: rgba(0, 240, 255, 0.25);
   --switch-bg-url: url(./assets/moon-stras.svg);
 }
 
@@ -21,14 +30,19 @@
   --surface-color: rgba(0, 0, 0, 0.05);
   --surface-color-hover: rgba(0, 0, 0, 0.02);
   --highlight-color: rgba(0, 0, 0, 0.1);
+  --neon: #6a00ff;
+  --neon-2: #d100a8;
   --switch-bg-url: url(./assets/sun.svg);
 }
 
 body {
-  background: var(--bg-url) no-repeat top center/cover;
-  height: 100vh;
+  background: var(--bg-url);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-attachment: fixed;
+  min-height: 100vh;
 }
-
 body * {
   font-family: "Inter", sans-serif;
   color: var(--text-color);
@@ -49,16 +63,41 @@ body * {
 
 #profile img {
   width: 112px;
- height: 112px;
- object-fit: cover;
- border-radius: 50%;
-
+  height: 112px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--neon);
+  box-shadow:
+    0 0 12px var(--neon),
+    0 0 32px var(--neon-2);
 }
 
 #profile p {
   font-weight: 500;
   line-height: 24px;
   margin-top: 8px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px var(--neon);
+}
+/* ===== camada 3: frase que digita sozinha ===== */
+#profile .bio {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 14px;
+  line-height: 20px;
+  min-height: 20px;
+  margin-top: 6px;
+  letter-spacing: 0;
+  text-shadow: none;
+}
+
+#profile .bio .cursor {
+  color: var(--neon);
+  font-family: "JetBrains Mono", monospace;
+  animation: blink 1s steps(1) infinite;
+}
+
+#profile .bio #typed {
+  font-family: "JetBrains Mono", monospace;
 }
 
 /* switch */
@@ -123,8 +162,9 @@ ul li a {
   padding: 16px 24px;
 
   background: var(--surface-color);
-  border: 1px solid var(--stroke-color);
+  border: 1px solid var(--neon);
   border-radius: 8px;
+  box-shadow: 0 0 6px var(--stroke-color);
 
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
@@ -132,15 +172,62 @@ ul li a {
   text-decoration: none;
   font-weight: 500;
 
-  transition: background 0.2s;
+  transition:
+    background 0.2s,
+    box-shadow 0.2s;
 }
 
-/* pseudo-selector */
 ul li a:hover {
   background: var(--surface-color-hover);
-  border: 1.5px solid var(--text-color);
+  box-shadow:
+    0 0 14px var(--neon),
+    0 0 28px var(--neon-2);
 }
 
+/* ===== camada 2: botões em estilo comando ===== */
+ul li a {
+  font-family: "JetBrains Mono", monospace;
+}
+
+ul li a:hover::after {
+  content: "_";
+  color: var(--neon);
+  margin-left: 2px;
+  animation: blink 1s steps(1) infinite;
+}
+
+/* ===== camada 4: entrada dos botões ===== */
+ul li {
+  opacity: 0;
+  animation: entrada 0.5s forwards;
+}
+
+ul li:nth-child(1) {
+  animation-delay: 0.1s;
+}
+ul li:nth-child(2) {
+  animation-delay: 0.25s;
+}
+ul li:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes entrada {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
 /* social links */
 #social-links {
   display: flex;
@@ -172,13 +259,24 @@ footer {
 }
 
 /* media queries */
-@media (min-width: 700px) {
-  :root {
-    --bg-url: url(./assets/bg-desktop.jpg);
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    #profile .bio .cursor {
+      animation: none;
+      @media (max-width: 480px) {
+        #profile .bio {
+          font-size: 12px;
+          line-height: 18px;
+          min-height: 36px;
+        }
+      }
+    }
   }
 
-  .light {
-    --bg-url: url(./assets/bg-desktop-light.jpg);
+  ul li a:hover::after {
+    animation: none;
   }
 }
 
@@ -198,5 +296,25 @@ footer {
   }
   to {
     left: 0;
+  }
+}
+
+/* brilho nos ícones sociais */
+#social-links a:hover {
+  box-shadow: 0 0 12px var(--neon);
+}
+
+/* foco visível para quem navega pelo teclado */
+ul li a:focus-visible,
+#social-links a:focus-visible,
+#switch button:focus-visible {
+  outline: 2px solid var(--neon-2);
+  outline-offset: 3px;
+}
+
+/* fundo do tema claro no desktop */
+@media (min-width: 700px) {
+  .light {
+    --bg-url: url(./assets/bg-desktop-light.jpg);
   }
 }
