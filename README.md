@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://keshver.github.io/projetosite/">🌐 Acessar projeto</a>
+  <a href="https://keshver.github.io/">🌐 Acessar projeto</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/keshver/projetosite">📁 Repositório</a>
 </p>
