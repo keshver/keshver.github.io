@@ -1,72 +1,128 @@
-DevLinks
+# ✨ DevLinks — Neon Edition
 
-Página de links em estilo neon e terminal, feita para ser meu cartão de visitas online.
-Ver o projeto no ar
+<p align="center">
+  <img src="assets/foto-perfil.jpg" width="120" alt="Foto de perfil de Keshiner">
+</p>
 
-Sobre | Funcionalidades | Tecnologias | Como rodar | Créditos | Licença
+<h3 align="center">Seu espaço. Seus links. Sua identidade.</h3>
 
-Mostrar imagem
+<p align="center">
+  Uma página de links com estética neon e inspiração em terminais, desenvolvida como cartão de visitas digital.
+</p>
 
-DevLinks no tema escuro DevLinks no tema claro
+<p align="center">
+  <a href="https://keshver.github.io/projetosite/">🌐 Acessar projeto</a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/keshver/projetosite">📁 Repositório</a>
+</p>
 
-<p align="center"> <sub>Tema escuro (esquerda) e tema claro (direita)</sub> </p>
-💻 Sobre
+---
 
-O DevLinks reúne em uma única página os links que mais importam para a minha vida profissional: portfólio, Instagram e LinkedIn.
+## 🖥️ Prévia do projeto
 
-O projeto começou a partir do DevLinks da Rocketseat, e eu refiz o visual e parte do comportamento para treinar HTML, CSS e JavaScript na prática.
+O DevLinks possui dois temas visuais, com alternância entre uma experiência escura e uma versão clara.
 
-Acesse o projeto online
-✨ Funcionalidades
-Tema escuro e tema claro, com botão para alternar
-Visual neon com brilho na foto, nos botões e nos ícones
-Botões em fonte monoespaçada, com cursor piscando ao passar o mouse
-Frase de apresentação que digita e apaga sozinha
-Entrada animada dos botões
-Respeita quem prefere menos animação (prefers-reduced-motion)
-Foco visível para navegação pelo teclado
-Layout responsivo para celular e computador
-🚀 Tecnologias
-HTML
-CSS (variáveis, gradientes, box-shadow, animações)
-JavaScript (alternância de tema e efeito de digitação)
-Git e GitHub Pages
-Google Fonts (Inter e JetBrains Mono)
-Ionicons (ícones das redes sociais)
-🛠️ Como rodar localmente
-bash
+### 🌙 Tema escuro
 
-# clonar o repositório
+<p align="center">
+  <img src="assets/preview1.png" alt="DevLinks no tema escuro" width="85%">
+</p>
 
+### ☀️ Tema claro
+
+<p align="center">
+  <img src="assets/preview2.png" alt="DevLinks no tema claro" width="85%">
+</p>
+
+---
+
+## 💻 Sobre o projeto
+
+O **DevLinks** reúne em uma única página os links mais importantes da minha vida profissional, como portfólio, Instagram e LinkedIn.
+
+O projeto começou a partir do DevLinks da Rocketseat. Posteriormente, desenvolvi uma identidade visual própria e implementei melhorias no comportamento da página.
+
+Mais do que um cartão de visitas, este projeto representa uma oportunidade de praticar desenvolvimento web e experimentar conceitos de interface, interatividade e acessibilidade.
+
+## ⚡ Funcionalidades
+
+- 🌙 Tema escuro e ☀️ tema claro, com alternância.
+- 💠 Identidade visual neon, com efeitos de brilho.
+- ⌨️ Botões com fonte monoespaçada e cursor interativo.
+- ✍️ Efeito de digitação automática na apresentação.
+- 🎬 Animação de entrada dos botões.
+- ♿ Suporte à preferência por movimento reduzido (`prefers-reduced-motion`).
+- 🎯 Foco visível para navegação pelo teclado.
+- 📱 Layout responsivo para celulares e computadores.
+
+## 🛠️ Tecnologias utilizadas
+
+| Tecnologia   | Aplicação                                      |
+| ------------ | ---------------------------------------------- |
+| HTML5        | Estrutura da página                            |
+| CSS3         | Estilização, variáveis, gradientes e animações |
+| JavaScript   | Alternância de temas e efeito de digitação     |
+| Git e GitHub | Versionamento e hospedagem                     |
+| Google Fonts | Inter e JetBrains Mono                         |
+| Ionicons     | Ícones das redes sociais                       |
+
+## 🚀 Como executar localmente
+
+**1. Clone o repositório:**
+
+```bash
 git clone https://github.com/keshver/projetosite.git
+```
 
-# entrar na pasta
+**2. Entre na pasta:**
 
+```bash
 cd projetosite
+```
 
-Depois é só abrir o index.html no navegador. Se preferir, use a extensão Live Server do VS Code, que atualiza a página sozinha a cada alteração.
+**3. Abra o projeto:**
 
-Estrutura
+Abra o arquivo `index.html` diretamente no navegador ou utilize a extensão Live Server no VS Code.
+
+## 📂 Estrutura do projeto
+
+```text
 projetosite/
-├── assets/ # imagens e ícones
+│
+├── assets/
+│   ├── foto-perfil.jpg
+│   ├── preview1.png
+│   ├── preview2.png
+│   └── ...
+│
+├── .github/
+├── .vscode/
+│
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
-🎨 Personalização
+```
 
-As cores do brilho ficam em duas variáveis no começo do style.css:
+## 🎨 Personalização
 
-css
+As cores principais dos efeitos neon podem ser alteradas nas variáveis CSS:
+
+```css
 --neon: #00f0ff;
 --neon-2: #ff2bd6;
+```
 
-Trocar esses dois valores muda o brilho da página inteira. As frases do efeito de digitação ficam na lista phrases do script.js.
+A alteração dessas variáveis permite personalizar os tons de brilho da interface.
 
-🙏 Créditos
+As frases utilizadas no efeito de digitação podem ser encontradas na lista `phrases`, dentro do arquivo `script.js`.
 
-Projeto baseado no DevLinks, programa gratuito da Rocketseat para ensino de tecnologias web. O redesign (tema neon, botões em estilo comando, efeito de digitação e foto) é de Keshiner Verônica.
+## 🙏 Créditos
 
-📝 Licença
+Projeto inspirado no **DevLinks**, iniciativa gratuita da [Rocketseat](https://www.rocketseat.com.br/) para o ensino de tecnologias web.
 
-Este projeto está sob a licença MIT. Consulte o arquivo LICENSE para mais detalhes.
+O redesign visual, a implementação dos temas, as animações e as personalizações foram desenvolvidos por **Keshiner Verônica**.
+
+## 📝 Licença
+
+Este projeto está sob a licença MIT. Consulte o arquivo `LICENSE` para mais informações.
